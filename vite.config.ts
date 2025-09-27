@@ -10,7 +10,7 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: 'autoUpdate',
-      includeAssets: ['favicon.ico', 'apple-touch-icon.png', 'mask-icon.svg'],
+      includeAssets: ['favicon.ico', 'apple-touch-icon.png', 'icons/icon-1.png', 'icons/icon-2.png', 'icons/icon-3.png', 'icons/icon-4.png', 'icons/icon-5.png', 'icons/icon-6.png'],
       manifest: {
         name: 'Shinya Calendar',
         short_name: 'Shinya',
@@ -18,15 +18,35 @@ export default defineConfig({
         theme_color: '#ffffff',
         icons: [
           {
-            src: 'pwa-192x192.png',
-            sizes: '192x192',
+            src: 'icons/icon-1.png',
+            sizes: '256x256',
             type: 'image/png'
           },
           {
-            src: 'pwa-512x512.png',
-            sizes: '512x512',
+            src: 'icons/icon-2.png',
+            sizes: '128x128',
             type: 'image/png'
-          }
+          },
+          {
+            src: 'icons/icon-3.png',
+            sizes: '64x64',
+            type: 'image/png'
+          },
+          {
+            src: 'icons/icon-4.png',
+            sizes: '48x48',
+            type: 'image/png'
+          },
+          {
+            src: 'icons/icon-5.png',
+            sizes: '32x32',
+            type: 'image/png'
+          },
+          {
+            src: 'icons/icon-6.png',
+            sizes: '16x16',
+            type: 'image/png'
+          },
         ]
       }
     }),
