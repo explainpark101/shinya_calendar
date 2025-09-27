@@ -12,6 +12,7 @@
     "dev": "vite",
     "prebuild": "tsc && vite build",
     "build": "yarn prebuild && electron-builder",
+    "build:web": "yarn prebuild",
     "build:win": "yarn prebuild && electron-builder --win",
     "build:mac": "yarn prebuild && electron-builder --mac",
     "build:linux": "yarn prebuild && electron-builder --linux",
@@ -67,6 +68,7 @@
     "vite": "^5.2.0",
     "vite-plugin-electron": "^0.28.0",
     "vite-plugin-electron-renderer": "^0.14.5",
+    "vite-plugin-pwa": "^1.0.3",
     "vitest": "^1.0.0",
     "wait-on": "^7.2.0"
   },
